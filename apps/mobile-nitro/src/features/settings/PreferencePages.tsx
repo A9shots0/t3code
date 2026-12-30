@@ -143,11 +143,7 @@ export function GeneralScreen() {
         />
       </GroupedSection>
       <GroupedSection
-        footer={m(
-          msg(
-            "Group sidebar threads into project folders. Pinned threads stay on top, and Snoozed and Settled stay below the folders.",
-          ),
-        )}
+        footer={m(msg("Organize threads into project folders, similar to Claude Code and Codex."))}
       >
         <ToggleRow
           title={m(msg("Boring sidebar (group by project)"))}
